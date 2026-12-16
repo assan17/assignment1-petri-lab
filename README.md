@@ -8,12 +8,19 @@ Java 17 or newer is required. Classes go directly in src, with no package line. 
 javac -d out src/*.java and runs with java -cp out Main and java -cp out PetriTests.
 
 ## 3. Screenshots
+
 ![Tick 6 output](docs/screenshots/Main%20Tick6%20dead.png)
+
 The output of Main class tick 6 where one Microbe dies
+
 ![Main output](docs/screenshots/Main%20output.png)
+
 The end of the output in Main class
+
 ![Petri Tests](docs/screenshots/PetriTests%20output.png)
+
 PetriTests output that all 10 tests passed
+
 ![UML](docs/classes.png)
 
 UML Diagram
